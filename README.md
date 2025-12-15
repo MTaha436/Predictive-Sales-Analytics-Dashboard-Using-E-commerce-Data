@@ -1,0 +1,2 @@
+# Predictive-Sales-Analytics-Dashboard-Using-E-commerce-Data
+E-commerce Sales Analytics &amp; Prediction Dashboard  A Streamlit-based web app that analyzes e-commerce data and predicts purchase amounts using machine learning. It integrates data preprocessing, interactive visualizations, customer insights, and a Random Forest regression model with hyperparameter tuning to forecast sales from real-world datasets.
